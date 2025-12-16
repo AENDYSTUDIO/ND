@@ -62,7 +62,7 @@
   },
   "devDependencies": {
     "@babel/plugin-transform-modules-commonjs": "^7.27.1",
-    "@testing-library/jest-dom": "^6.1.4",
+    "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^13.4.0",
     "@types/bcryptjs": "^2.4.6",
     "@types/fluent-ffmpeg": "^2.1.24",
